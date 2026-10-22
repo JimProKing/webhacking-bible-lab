@@ -1,6 +1,10 @@
-# VulnBoard
+# 웹 해킹 바이블 랩
 
-**크리핵티브의 「한 권으로 끝내는 웹 해킹 바이블」을 읽으면서, 직접 부숴보는 실습장**
+**크리핵티브의 「한 권으로 끝내는 웹 해킹 바이블」을 읽으면서, 직접 부숴보는 실습장** (VulnBoard v2)
+
+| 분류 | 상태 | 스택 | 바로 보기 |
+| --- | --- | --- | --- |
+| 웹 보안 · 실습 랩 | 완료 | Python · Flask · SQLite | [Live](https://web-production-debfb.up.railway.app/) |
 
 책만 읽다 보면 SQL Injection이나 XSS가 "남의 이야기"처럼 느껴진다.  
 이 프로젝트는 그 갭을 메우려고 만든 **의도적으로 취약한 게시판**이다. 로그인을 우회하고, DB를 털고, 세션을 훔치고, 코드를 고쳐본다. 공격이 성공하는 순간, 방어가 왜 필요한지 비로소 보인다.
@@ -144,3 +148,10 @@ problems/
 **문제 01 폴더를 열고, Burp를 켜고, 시작하세요.**
 
 공격이 되는 순간, 그때 비로소 웹 해킹이 "내 것"이 됩니다.
+
+---
+
+**관련 저장소** · [VulnBoard](https://github.com/JimProKing/VulnBoard) · [sql-injection-lab](https://github.com/JimProKing/sql-injection-lab) · [api-hacking-notes](https://github.com/JimProKing/api-hacking-notes) · [Unprotected-Admin-Functionality-simple](https://github.com/JimProKing/Unprotected-Admin-Functionality-simple) · [File-Path-Traversal-simple](https://github.com/JimProKing/File-Path-Traversal-simple) · [dreamhack](https://github.com/JimProKing/dreamhack)
+
+<sub>[JimProKing](https://github.com/JimProKing) · 이영찬 — 전체 저장소는 프로필의 프로젝트 지도에서 분야별로 볼 수 있습니다.</sub>
+<!-- jpk-footer -->
